@@ -18,4 +18,4 @@ jobs:
         with:
           repoToken: ${{ secrets.GITHUB_TOKEN }}
           firebaseServiceAccount: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_MESSAGE_PROJECT_375DC }}
-          projectId: message-project-375dc
+          projectId: andalbscs3rdyear
